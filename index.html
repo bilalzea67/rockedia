@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rockedia | Agence Marketing Digital</title>
+    <meta
+      name="description"
+      content="Rockedia accompagne les marques avec la création de sites web performants et la production de contenu pour les réseaux sociaux."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://js.stripe.com/v3/"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="grid-overlay"></div>
+
+    <header class="topbar site-nav">
+      <a class="brand" href="#home">Rockedia</a>
+      <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mainNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav" id="mainNav">
+        <a href="#services">Services</a>
+        <a href="#commander">Commander</a>
+        <a href="#portfolio">Projets</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-small" href="#contact">Devis gratuit</a>
+    </header>
+
+    <main>
+      <section id="home" class="hero container">
+        <div class="hero-copy reveal">
+          <p class="kicker">Agence marketing digital</p>
+          <h1>
+            Transformez votre présence en ligne avec un site web fort et du contenu social qui attire.
+          </h1>
+          <p class="lead">
+            Rockedia aide les entrepreneurs et marques à convertir leur audience avec des sites web modernes et
+            des contenus pensés pour Instagram, TikTok et plus.
+          </p>
+          <div class="cta-row">
+            <a class="btn" href="#contact">Lancer mon projet</a>
+            <a class="btn btn-ghost" href="#services">Voir les services</a>
+          </div>
+          <div class="trust-strip reveal delay-2">
+            <div>
+              <strong>+30</strong>
+              <span>Projets créatifs accompagnés</span>
+            </div>
+            <div>
+              <strong>100%</strong>
+              <span>Site responsive mobile</span>
+            </div>
+            <div>
+              <strong>48h</strong>
+              <span>Premier retour sur votre demande</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card reveal delay-1">
+          <img
+            class="media-img"
+            src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80"
+            alt="Dashboard marketing digital"
+          />
+          <p class="card-title">Ce que vous gagnez avec Rockedia</p>
+          <ul>
+            <li>Positionnement visuel premium</li>
+            <li>Site web rapide, responsive et orienté conversion</li>
+            <li>Contenu social cohérent avec votre image de marque</li>
+            <li>Accompagnement stratégique simple et efficace</li>
+          </ul>
+          <div class="badge">Disponible pour nouveaux projets</div>
+        </div>
+      </section>
+
+      <section id="services" class="section container">
+        <div class="section-head reveal">
+          <p class="kicker">Services</p>
+          <h2>Deux expertises pour accélérer votre croissance</h2>
+        </div>
+        <div class="cards">
+          <article class="card reveal delay-1">
+            <img
+              class="media-img"
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80"
+              alt="Création de site web"
+            />
+            <h3>Creation de site web</h3>
+            <p>
+              Site vitrine ou landing page professionnelle, structure claire, design impactant et parcours orienté
+              prise de contact.
+            </p>
+            <ul>
+              <li>Design sur mesure</li>
+              <li>Version mobile optimisée</li>
+              <li>SEO de base intégré</li>
+              <li>Intégration formulaire de contact</li>
+              <li>Call-to-action conversion</li>
+            </ul>
+          </article>
+
+          <article class="card reveal delay-2">
+            <img
+              class="media-img"
+              src="https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?auto=format&fit=crop&w=1200&q=80"
+              alt="Création de contenu réseaux sociaux"
+            />
+            <h3>Contenu reseaux sociaux</h3>
+            <p>
+              Création de visuels, carrousels, scripts courts et formats adaptés à votre audience pour développer
+              votre notoriété.
+            </p>
+            <ul>
+              <li>Calendrier éditorial</li>
+              <li>Direction créative</li>
+              <li>Formats qui engagent</li>
+              <li>Hooks et scripts reels</li>
+              <li>Pack carrousels + captions</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="commander" class="section container">
+        <div class="section-head reveal">
+          <p class="kicker">Commande en ligne</p>
+          <h2>Payez votre offre directement avec Stripe</h2>
+          <p>
+            Sélectionnez l'offre qui vous convient et finalisez votre commande en paiement sécurisé.
+          </p>
+        </div>
+        <div class="checkout-grid">
+          <article class="checkout-card reveal delay-1">
+            <p class="offer-name">Site web</p>
+            <h3>Site vitrine</h3>
+            <p class="price">300€</p>
+            <p class="checkout-text">Site vitrine professionnel prêt à convertir vos visiteurs.</p>
+            <ul class="checkout-features">
+              <li>Design sur mesure (1 page)</li>
+              <li>Version mobile optimisée</li>
+              <li>Section services + CTA conversion</li>
+              <li>Formulaire de contact intégré</li>
+              <li>Mise en ligne et configuration de base</li>
+            </ul>
+            <button class="btn checkout-btn" data-offer="site_vitrine" type="button">Commander maintenant</button>
+          </article>
+          <article class="checkout-card reveal delay-2">
+            <p class="offer-name">Site web</p>
+            <h3>Site e-commerce</h3>
+            <p class="price">500€</p>
+            <p class="checkout-text">Boutique en ligne optimisée pour vendre vos produits.</p>
+            <ul class="checkout-features">
+              <li>Structure boutique + pages clés</li>
+              <li>Configuration catalogue produits (jusqu'à 20 produits inclus)</li>
+              <li>Tunnel de commande optimisé</li>
+              <li>Responsive mobile complet</li>
+              <li>SEO technique de base</li>
+            </ul>
+            <button class="btn checkout-btn" data-offer="site_ecommerce" type="button">Commander maintenant</button>
+          </article>
+          <article class="checkout-card reveal delay-1">
+            <p class="offer-name">Réseaux sociaux</p>
+            <h3>Pack Essentiel</h3>
+            <p class="price">150€ / mois</p>
+            <p class="checkout-text">Idéal pour démarrer avec une présence régulière.</p>
+            <ul class="checkout-features">
+              <li>8 contenus / mois (visuels + captions)</li>
+              <li>Calendrier éditorial simple</li>
+              <li>Direction créative de base</li>
+              <li>1 point mensuel de suivi</li>
+            </ul>
+            <button class="btn checkout-btn" data-offer="social_starter" type="button">Commander maintenant</button>
+          </article>
+          <article class="checkout-card reveal delay-2">
+            <p class="offer-name">Réseaux sociaux</p>
+            <h3>Pack Avancé</h3>
+            <p class="price">300€ / mois</p>
+            <p class="checkout-text">Un rythme de contenu renforcé pour accélérer vos résultats.</p>
+            <ul class="checkout-features">
+              <li>12 contenus / mois multi-formats</li>
+              <li>Hooks et scripts courts</li>
+              <li>Plan éditorial stratégique</li>
+              <li>Analyse mensuelle des performances</li>
+            </ul>
+            <button class="btn checkout-btn" data-offer="social_growth" type="button">Commander maintenant</button>
+          </article>
+          <article class="checkout-card reveal delay-3">
+            <p class="offer-name">Réseaux sociaux</p>
+            <h3>Pack Premium</h3>
+            <p class="price">450€ / mois</p>
+            <p class="checkout-text">Accompagnement mensuel avancé avec suivi prioritaire.</p>
+            <ul class="checkout-features">
+              <li>16 contenus / mois (reels + carrousels)</li>
+              <li>Stratégie éditoriale avancée</li>
+              <li>Optimisation continue des formats</li>
+              <li>Suivi prioritaire + ajustements rapides</li>
+            </ul>
+            <button class="btn checkout-btn" data-offer="social_premium" type="button">Commander maintenant</button>
+          </article>
+        </div>
+        <p class="checkout-note reveal delay-3">
+          Paiement sécurisé par Stripe. Une facture peut être envoyée après validation.
+        </p>
+        <div class="checkout-actions reveal delay-3">
+          <a class="btn btn-ghost" href="#contact">Contacter Rockedia</a>
+          <a class="btn btn-ghost" href="#faq">Voir la FAQ</a>
+        </div>
+        <p id="paymentFeedback" class="feedback checkout-feedback" aria-live="polite"></p>
+        <div id="paymentSuccessMessage" class="payment-success" aria-live="polite"></div>
+        <div id="embeddedCheckoutWrap" class="embedded-checkout-wrap reveal">
+          <div id="embedded-checkout"></div>
+        </div>
+      </section>
+
+      <section id="portfolio" class="section container">
+        <div class="section-head reveal">
+          <p class="kicker">Projets</p>
+          <h2>Case studies</h2>
+          <p>Découvrez des exemples de résultats obtenus sur des projets web et social media.</p>
+        </div>
+        <div class="case-grid">
+          <article class="case-card reveal delay-1">
+            <img
+              class="media-img"
+              src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1200&q=80"
+              alt="Case study site vitrine"
+            />
+            <p class="case-tag">Case study 01</p>
+            <h3>Studio Nova - Refonte site vitrine</h3>
+            <p>Objectif: transformer les visiteurs en prises de rendez-vous qualifiées.</p>
+            <ul>
+              <li>+42% de demandes de contact</li>
+              <li>Temps moyen sur site: +1m35</li>
+              <li>Taux de rebond: -28%</li>
+            </ul>
+          </article>
+          <article class="case-card reveal delay-2">
+            <img
+              class="media-img"
+              src="https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=1200&q=80"
+              alt="Case study e-commerce"
+            />
+            <p class="case-tag">Case study 02</p>
+            <h3>Luma Store - Lancement e-commerce</h3>
+            <p>Objectif: augmenter les ventes en ligne avec un tunnel d'achat plus simple.</p>
+            <ul>
+              <li>+31% de conversion checkout</li>
+              <li>+22% de panier moyen</li>
+              <li>+58% de trafic mobile converti</li>
+            </ul>
+          </article>
+          <article class="case-card reveal delay-3">
+            <img
+              class="media-img"
+              src="https://images.unsplash.com/photo-1611162618071-b39a2ec055fb?auto=format&fit=crop&w=1200&q=80"
+              alt="Case study création de contenu"
+            />
+            <p class="case-tag">Case study 03</p>
+            <h3>Atelier M - Accompagnement contenu mensuel</h3>
+            <p>Objectif: publier avec régularité et augmenter l'engagement sur Instagram.</p>
+            <ul>
+              <li>+74% d'engagement moyen</li>
+              <li>+1 900 abonnés en 3 mois</li>
+              <li>18 leads entrants via social media</li>
+            </ul>
+          </article>
+          <article class="case-card reveal delay-1">
+            <img
+              class="media-img"
+              src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80"
+              alt="Case study branding et landing page"
+            />
+            <p class="case-tag">Case study 04</p>
+            <h3>Helio Agency - Landing page acquisition</h3>
+            <p>Objectif: augmenter les demandes entrantes sur une offre de service premium.</p>
+            <ul>
+              <li>+63% de leads qualifiés</li>
+              <li>Coût par lead: -24%</li>
+              <li>CTR boutons CTA: +37%</li>
+            </ul>
+          </article>
+          <article class="case-card reveal delay-2">
+            <img
+              class="media-img"
+              src="https://images.unsplash.com/photo-1557838923-2985c318be48?auto=format&fit=crop&w=1200&q=80"
+              alt="Case study boutique en ligne"
+            />
+            <p class="case-tag">Case study 05</p>
+            <h3>Maison Joya - Optimisation boutique en ligne</h3>
+            <p>Objectif: améliorer la performance mobile et réduire l'abandon panier.</p>
+            <ul>
+              <li>+29% de conversion mobile</li>
+              <li>Abandon panier: -19%</li>
+              <li>Ventes mensuelles: +34%</li>
+            </ul>
+          </article>
+          <article class="case-card reveal delay-3">
+            <img
+              class="media-img"
+              src="https://images.unsplash.com/photo-1613909207039-6b173b755cc1?auto=format&fit=crop&w=1200&q=80"
+              alt="Case study stratégie Instagram"
+            />
+            <p class="case-tag">Case study 06</p>
+            <h3>Nova Beauty - Stratégie contenu Instagram</h3>
+            <p>Objectif: professionnaliser la ligne éditoriale et augmenter les demandes en DM.</p>
+            <ul>
+              <li>+81% de portée organique</li>
+              <li>+46% de sauvegardes sur carrousels</li>
+              <li>+27 demandes client/mois</li>
+            </ul>
+          </article>
+        </div>
+        <div class="timeline">
+          <div class="step reveal delay-1">
+            <span>01</span>
+            <h3>Call découverte</h3>
+            <p>On définit vos objectifs business, votre cible et le style visuel attendu.</p>
+          </div>
+          <div class="step reveal delay-2">
+            <span>02</span>
+            <h3>Création & validation</h3>
+            <p>Je construis votre site et/ou vos contenus, avec retours rapides et ajustements précis.</p>
+          </div>
+          <div class="step reveal delay-3">
+            <span>03</span>
+            <h3>Mise en ligne & suivi</h3>
+            <p>Votre projet est livré prêt à performer, avec recommandations pour maintenir les résultats.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section container">
+        <div class="section-head reveal">
+          <p class="kicker">FAQ</p>
+          <h2>Questions fréquentes</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item reveal delay-1">
+            <summary>Combien de temps faut-il pour créer mon site ?</summary>
+            <p>
+              La durée dépend du périmètre, mais un site vitrine peut généralement être prêt en quelques jours après
+              validation du contenu.
+            </p>
+          </details>
+          <details class="faq-item reveal delay-2">
+            <summary>Est-ce que vous créez aussi le contenu social ?</summary>
+            <p>
+              Oui. Rockedia propose la création de carrousels, visuels, captions et idées de formats adaptés à votre
+              audience.
+            </p>
+          </details>
+          <details class="faq-item reveal delay-3">
+            <summary>Puis-je demander seulement un service ?</summary>
+            <p>Oui, vous pouvez choisir uniquement le site web ou uniquement le contenu social selon votre besoin.</p>
+          </details>
+          <details class="faq-item reveal delay-1">
+            <summary>Travaillez-vous avec tous les secteurs d'activité ?</summary>
+            <p>
+              Oui, tant que votre offre peut être présentée de manière claire et différenciante en ligne. Le message
+              est adapté à votre marché.
+            </p>
+          </details>
+          <details class="faq-item reveal delay-2">
+            <summary>Comment se passe le paiement des prestations ?</summary>
+            <p>
+              Les modalités sont définies dans le devis: acompte au démarrage puis solde à la livraison, ou mensualité
+              pour l'accompagnement contenu.
+            </p>
+          </details>
+          <details class="faq-item reveal delay-3">
+            <summary>Puis-je faire des modifications après livraison ?</summary>
+            <p>
+              Oui. Des ajustements sont prévus pendant la phase de validation, puis des options d'évolution restent
+              possibles après mise en ligne.
+            </p>
+          </details>
+          <details class="faq-item reveal delay-1">
+            <summary>Proposez-vous aussi l'accompagnement stratégique ?</summary>
+            <p>
+              Oui, Rockedia peut vous accompagner sur le positionnement, le message, les offres et la cohérence entre
+              votre site web et vos contenus sociaux.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section id="contact" class="section container contact-section">
+        <div class="section-head reveal">
+          <p class="kicker">Contact</p>
+          <h2>Parlons de votre projet</h2>
+          <p>
+            Remplissez le formulaire ci-dessous. Un email prérempli s’ouvrira pour envoyer votre demande.
+          </p>
+        </div>
+
+        <form id="contactForm" class="contact-form reveal delay-1">
+          <label>
+            Nom
+            <input type="text" name="name" placeholder="Votre nom" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="votre@email.com" required />
+          </label>
+          <label>
+            Service souhaité
+            <select name="service" required>
+              <option value="" disabled selected>Choisissez un service</option>
+              <option value="Site vitrine">Site vitrine</option>
+              <option value="Site e-commerce">Site e-commerce</option>
+              <option value="Pack Essentiel">Pack Essentiel</option>
+              <option value="Pack Avancé">Pack Avancé</option>
+              <option value="Pack Premium">Pack Premium</option>
+            </select>
+          </label>
+          <label>
+            Message
+            <textarea
+              name="message"
+              rows="5"
+              placeholder="Décrivez rapidement votre besoin..."
+              required
+            ></textarea>
+          </label>
+          <button type="submit" class="btn">Envoyer la demande</button>
+          <p id="formFeedback" class="feedback" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer container">
+      <p>© <span id="year"></span> Rockedia. Tous droits réservés.</p>
+      <div class="footer-links">
+        <a href="tel:+33769561770">07 69 56 17 70</a>
+        <a href="mailto:rockediafr@gmail.com">rockediafr@gmail.com</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+      </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" type="button" aria-label="Retour en haut">
+      ↑
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>

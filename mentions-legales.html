@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mentions légales | Rockedia</title>
+    <meta
+      name="description"
+      content="Mentions légales du site Rockedia, agence de marketing digital."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="grid-overlay"></div>
+
+    <header class="topbar">
+      <a class="brand" href="index.html">Rockedia</a>
+      <nav class="nav">
+        <a href="index.html">Retour au site</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section container">
+        <div class="section-head">
+          <p class="kicker">Informations légales</p>
+          <h1>Mentions légales</h1>
+        </div>
+        <div class="legal-box">
+          <p><strong>Éditeur du site :</strong> Rockedia</p>
+          <p><strong>Responsable de publication :</strong> Rockedia</p>
+          <p><strong>Email :</strong> <a href="mailto:rockediafr@gmail.com">rockediafr@gmail.com</a></p>
+          <p><strong>Téléphone :</strong> <a href="tel:+33769561770">07 69 56 17 70</a></p>
+          <p><strong>Objet du site :</strong> présentation des services de création de site web et contenu social.</p>
+          <p>
+            <strong>Données personnelles :</strong> les informations transmises via les formulaires de contact sont
+            utilisées uniquement pour répondre à votre demande.
+          </p>
+          <p>
+            <strong>Propriété intellectuelle :</strong> l'ensemble des contenus (textes, images, structure) est
+            protégé. Toute reproduction sans autorisation est interdite.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer container">
+      <p>© <span id="year"></span> Rockedia. Tous droits réservés.</p>
+      <div class="footer-links">
+        <a href="index.html">Retour à l'accueil</a>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
